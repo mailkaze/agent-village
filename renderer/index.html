@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:"
+    />
+    <title>Agent Village</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="titlebar">
+      <span class="logo" aria-hidden="true"></span>
+      <span class="name">Agent Village</span>
+      <span id="counts"></span>
+      <span class="spacer"></span>
+      <button id="pin" type="button" title="Keep the window on top" aria-label="Keep the window on top">
+        <svg viewBox="0 0 7 8" width="14" height="16" shape-rendering="crispEdges" aria-hidden="true">
+          <path fill="currentColor" d="M2 0h3v1h-3zM1 1h5v2h-5zM2 3h3v1h-3zM0 4h7v1h-7zM3 5h1v3h-1z" />
+        </svg>
+      </button>
+      <button id="close" type="button" title="Close" aria-label="Close">
+        <svg viewBox="0 0 7 7" width="14" height="14" shape-rendering="crispEdges" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M0 0h1v1h-1zM6 0h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM2 2h1v1h-1zM4 2h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM1 5h1v1h-1zM5 5h1v1h-1zM0 6h1v1h-1zM6 6h1v1h-1z"
+          />
+        </svg>
+      </button>
+    </header>
+    <main id="stage">
+      <canvas id="world"></canvas>
+      <div id="labels"></div>
+      <div id="empty" hidden>
+        <strong>The village is quiet</strong>
+        <span>Claude sessions active in the last hour show up here.</span>
+      </div>
+      <div id="tooltip" hidden></div>
+    </main>
+    <script src="sprites.js"></script>
+    <script src="sky.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
