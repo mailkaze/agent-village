@@ -76,7 +76,13 @@
   // Espacio libre sobre la isla para cabezas, bocadillos y banderín.
   const headroomFor = (size) => (size === 3 ? 16 : 22);
   const cellOf = (size) => ({ w: size * TW + PAD * 2, h: headroomFor(size) + size * TH + DEPTH + 2 });
-  const biomeOf = (session) => (session ? BIOME_KEYS[S.hash(session.project) % BIOME_KEYS.length] : 'grass');
+  // Bioma al azar por isla, sin mirar el proyecto: se sortea al verla por primera vez y se mantiene
+  // mientras la app siga abierta (la caché de islas lo da por fijo).
+  const biomes = new Map();
+  const biomeOf = (key) => {
+    if (!biomes.has(key)) biomes.set(key, BIOME_KEYS[Math.floor(Math.random() * BIOME_KEYS.length)]);
+    return biomes.get(key);
+  };
 
   // Agrupa las sesiones del mismo proyecto para que queden juntas (y unidas por puentes).
   function groupByProject(list) {
@@ -139,7 +145,7 @@
           key,
           size,
           row: rowIndex,
-          biome: S.BIOMES[biomeOf(session)],
+          biome: S.BIOMES[biomeOf(key)],
           cellX,
           cellW: cell.w,
           originX: Math.round(cellX + cell.w / 2),

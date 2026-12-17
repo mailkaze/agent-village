@@ -43,7 +43,7 @@ Sessions without activity for an hour disappear.
 ## Ambient details
 
 - The sky follows your local time: dawn, day with clouds and birds, dusk, and night with moon, stars and shooting stars.
-- Each project gets a biome (grass, snow, desert or autumn); islands of the same project stand together, joined by a rope bridge.
+- Each island gets a random biome (grass, snow, desert or autumn), whatever its project, drawn again every time the app opens; islands of the same project stand together, joined by a rope bridge.
 - Islands grow with the session: more flowers, then trees as tools are used, and a little house for long sessions.
 - Characters hold a tool for what they are doing: hammer (edit), magnifier (read/search), laptop (Bash), globe (web).
 - A finished subagent walks to its lead with a scroll, hands it over and sits down.
