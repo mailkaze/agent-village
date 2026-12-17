@@ -8,8 +8,8 @@
     "start": "electron .",
     "demo": "electron . --demo",
     "test": "node --test \"test/*.test.js\"",
-    "package": "electron-packager . \"Agent Village\" --platform=darwin --arch=arm64 --icon=build/icon.icns --app-bundle-id=local.agent-village --out=dist --overwrite --ignore=\"^/(dist|odd|test|build)\" && codesign --force --deep --sign - \"dist/Agent Village-darwin-arm64/Agent Village.app\"",
-    "package:win": "electron-packager . \"Agent Village\" --platform=win32 --arch=x64 --icon=build/icon.ico --win32metadata.ProductName=\"Agent Village\" --win32metadata.FileDescription=\"Agent Village\" --out=dist --overwrite --ignore=\"^/(dist|odd|test|build)\" && cd dist && rm -f \"Agent Village-win32-x64.zip\" && zip -qrX \"Agent Village-win32-x64.zip\" \"Agent Village-win32-x64\""
+    "package": "electron-packager . \"Agent Village\" --platform=darwin --arch=arm64 --icon=build/icon.icns --app-bundle-id=local.agent-village --out=dist --overwrite --ignore=\"^/(dist|odd|test|build|docs)\" && codesign --force --deep --sign - \"dist/Agent Village-darwin-arm64/Agent Village.app\"",
+    "package:win": "electron-packager . \"Agent Village\" --platform=win32 --arch=x64 --icon=build/icon.ico --win32metadata.ProductName=\"Agent Village\" --win32metadata.FileDescription=\"Agent Village\" --out=dist --overwrite --ignore=\"^/(dist|odd|test|build|docs)\" && cd dist && rm -f \"Agent Village-win32-x64.zip\" && zip -qrX \"Agent Village-win32-x64.zip\" \"Agent Village-win32-x64\""
   },
   "license": "MIT",
   "devDependencies": {

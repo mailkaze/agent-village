@@ -4,6 +4,8 @@ A tiny always-on-top desktop window that shows every Claude Code session running
 
 Hover any character to see what it is doing: current tool, task, last message, recent actions and model.
 
+<img src="docs/screenshot.png" alt="Agent Village in demo mode: four sessions on floating islands, with their subagents" width="346">
+
 ## Run
 
 ```bash
